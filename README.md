@@ -36,7 +36,7 @@ cd opencv-practice
 2. Instalar dependencias:
 
 ```bash
-pip install opencv-python mediapipe numpy
+pip install -r requirements.txt
 ```
 
 3. Ejecutar:
