@@ -29,8 +29,8 @@ Juega contra la computadora usando gestos de mano. El sistema detecta tu jugada,
 1. Clonar el repositorio:
 
 ```bash
-git clone https://github.com/tu-usuario/opencv-gesture-controller.git
-cd opencv-gesture-controller
+git clone https://github.com/Josettz/opencv-practice.git
+cd opencv-practice
 ```
 
 2. Instalar dependencias:
